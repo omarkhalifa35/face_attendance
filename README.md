@@ -138,17 +138,7 @@ face_attendance/
 
 ---
 
-## 👥 Team
 
-| Member | Responsibility |
-|---|---|
-| **Member 1** | Dataset analysis and preprocessing |
-| **Member 2** | Feature extraction (HOG, LBP) and PCA |
-| **Member 3** | Training and tuning the ML models |
-| **Member 4** | Evaluation, model comparison, face recognition and Unknown detection |
-| **Member 5** | Streamlit application and attendance database |
-
----
 
 ## ⚠️ Limitations
 
